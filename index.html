@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Airbnb 民宿 FAQ</title>
+  <meta
+    name="description"
+    content="Airbnb 民宿中英文 FAQ 页面，支持房源切换、语言切换、图片切换，并从 JSON 文件读取每套房源信息。"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">⌂</span>
+        <span data-i18n="brand">民宿 FAQ</span>
+      </a>
+
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#houses" data-i18n="navHouses">房源</a>
+          <a href="#quick-info" data-i18n="navQuick">快速信息</a>
+          <a href="#faq" data-i18n="navFaq">常见问题</a>
+          <a href="#contact" data-i18n="navContact">联系房东</a>
+        </div>
+
+        <div class="language-toggle">
+          <button id="zhButton" class="active" type="button">中文</button>
+          <button id="enButton" type="button">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="eyebrow">
+            住客指南 · 房源信息
+          </span>
+
+          <h1 id="heroTitle">
+            入住前需要了解的一切，都在这里。
+          </h1>
+
+          <p id="heroText">
+            请选择你预订的房源，页面会显示对应的入住、停车、Wi-Fi、房屋规则和周边信息。
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#faq" data-i18n="heroPrimary">
+              查看常见问题
+            </a>
+            <a class="button button-secondary" href="#contact" data-i18n="heroSecondary">
+              需要帮助？
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="property-card" id="propertyCard">
+            <div class="image-controls" id="imageControls">
+              <button class="image-button" id="prevImage" type="button" aria-label="Previous image">
+                ‹
+              </button>
+
+              <span class="image-count" id="imageCount">
+                1 / 1
+              </span>
+
+              <button class="image-button" id="nextImage" type="button" aria-label="Next image">
+                ›
+              </button>
+            </div>
+
+            <h2 id="propertyTitle">房源名称</h2>
+            <p id="propertyText">房源简介</p>
+            <p class="property-address" id="propertyAddress"></p>
+
+            <div class="property-meta" id="propertyMeta"></div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container house-section" id="houses">
+        <div class="section-mini-header">
+          <div>
+            <span class="eyebrow small" data-i18n="houseEyebrow">
+              选择房源
+            </span>
+            <h2 data-i18n="houseTitle">
+              请选择你预订的房子
+            </h2>
+          </div>
+
+          <p data-i18n="houseSubtitle">
+            点击不同房源，页面内容会自动切换，但整体 UI 保持一致。
+          </p>
+        </div>
+
+        <div class="house-tabs" id="houseTabs"></div>
+      </div>
+
+      <div class="container quick-info" id="quick-info">
+        <div class="info-card">
+          <strong id="checkInTime">下午 4 点</strong>
+          <span data-i18n="checkInLabel">标准入住时间</span>
+        </div>
+
+        <div class="info-card">
+          <strong id="checkOutTime">上午 11 点</strong>
+          <span data-i18n="checkOutLabel">标准退房时间</span>
+        </div>
+
+        <div class="info-card">
+          <strong id="parkingCount">2 个</strong>
+          <span data-i18n="parkingLabel">免费停车位</span>
+        </div>
+
+        <div class="info-card">
+          <strong id="quietTime">晚上 10 点</strong>
+          <span data-i18n="quietLabel">安静时段开始</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="faqTitle">常见问题</h2>
+            <p data-i18n="faqSubtitle">
+              你可以搜索关键词，或按照类别筛选。
+            </p>
+          </div>
+        </div>
+
+        <div class="search-panel">
+          <div class="search-row">
+            <input
+              id="faqSearch"
+              class="search-input"
+              type="search"
+              placeholder="搜索：入住、停车、Wi-Fi、洗衣、宠物……"
+            />
+
+            <button
+              class="button button-primary"
+              id="expandAll"
+              type="button"
+              data-i18n="expandAll"
+            >
+              展开全部
+            </button>
+          </div>
+
+          <div class="category-tabs">
+            <button class="tab active" data-category="all" type="button" data-i18n="tabAll">
+              全部
+            </button>
+            <button class="tab" data-category="arrival" type="button" data-i18n="tabArrival">
+              入住/退房
+            </button>
+            <button class="tab" data-category="home" type="button" data-i18n="tabHome">
+              房屋设施
+            </button>
+            <button class="tab" data-category="rules" type="button" data-i18n="tabRules">
+              房屋规则
+            </button>
+            <button class="tab" data-category="local" type="button" data-i18n="tabLocal">
+              周边信息
+            </button>
+          </div>
+        </div>
+
+        <div class="faq-layout">
+          <div class="faq-list" id="faqList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <h2 data-i18n="contactTitle">还有其他问题？</h2>
+            <p data-i18n="contactText">
+              入住前请给房东发送消息。我们很乐意帮助你顺利入住。
+            </p>
+          </div>
+
+          <a
+            class="button button-primary"
+            id="contactButton"
+            href="lydia17883@gmail.com"
+            data-i18n="contactButton"
+          >
+            邮件联系房东
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" data-i18n="footer">
+      © 2026 民宿 FAQ。此页面为示例模板，发布前请替换所有临时内容。
+    </div>
+  </footer>
+</body>
+</html>

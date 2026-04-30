@@ -1,0 +1,138 @@
+{
+  "id": "eagle-nest",
+  "gallery": [
+    "asset/exterior.jpg",
+    "asset/living-room.jpg",
+    "asset/bedroom.jpg"
+  ],
+  "zh": {
+    "chip": "两房",
+    "name": "Eagle Nest 两房套房",
+    "shortName": "Eagle Nest 两房",
+    "address": "6374 Icarus Drive, Nanaimo, BC",
+    "shortDescription": "安静舒适，适合小家庭或短期停留。",
+    "description": "两房套房，适合小家庭、朋友或商务短住，生活设施齐全，入住方便。",
+    "heroTitle": "欢迎入住 Eagle Nest 两房套房。",
+    "heroText": "适合小家庭、朋友或商务短住，生活设施齐全，入住方便。",
+    "checkIn": "下午 4 点",
+    "checkOut": "上午 11 点",
+    "parking": "1 个",
+    "quietHours": "晚上 10 点",
+    "contactEmail": "lydia17883@gmail.com",
+    "tags": [
+      "两房",
+      "独立入口",
+      "安静社区",
+      "免费停车"
+    ],
+    "faq": [
+      {
+        "category": "arrival",
+        "question": "如何自助入住？",
+        "answer": "入住当天会发送门锁密码和入口照片。请从指定入口进入。",
+        "keywords": "入住 自助入住 门锁 密码 入口"
+      },
+      {
+        "category": "arrival",
+        "question": "是否有停车位？",
+        "answer": "提供一个免费停车位。额外车辆请使用合法街边停车。",
+        "keywords": "停车 车位 街边"
+      },
+      {
+        "category": "home",
+        "question": "有没有洗衣房？",
+        "answer": "此房源暂不提供洗衣房。长住客人请提前联系房东确认安排。",
+        "keywords": "洗衣 洗衣机 烘干机 laundry"
+      },
+      {
+        "category": "home",
+        "question": "是否提供床品和毛巾？",
+        "answer": "提供干净床品、浴巾和基础洗漱用品。",
+        "keywords": "床品 毛巾 洗漱用品"
+      },
+      {
+        "category": "rules",
+        "question": "可以带宠物吗？",
+        "answer": "默认不允许携带宠物。如有特殊情况，请提前联系房东。",
+        "keywords": "宠物 dog cat pet"
+      },
+      {
+        "category": "arrival",
+        "question": "退房时间可以延迟吗？",
+        "answer": "标准退房时间为上午 11 点。如需延迟，请提前询问，视当天清洁安排决定。",
+        "keywords": "退房 延迟 check out"
+      },
+      {
+        "category": "local",
+        "question": "附近可以买东西吗？",
+        "answer": "附近有超市、便利店和咖啡店，开车几分钟可到。",
+        "keywords": "超市 便利店 咖啡店"
+      }
+    ]
+  },
+  "en": {
+    "chip": "2BR",
+    "name": "Eagle Nest 2BR Suite",
+    "shortName": "Eagle Nest 2BR",
+    "address": "6374 Icarus Drive, Nanaimo, BC",
+    "shortDescription": "Quiet and comfortable, ideal for small families or short stays.",
+    "description": "A comfortable two-bedroom suite for small families, friends, or business trips, with convenient self check-in.",
+    "heroTitle": "Welcome to Eagle Nest 2BR Suite.",
+    "heroText": "A comfortable stay for small families, friends, or business trips, with convenient self check-in.",
+    "checkIn": "4 PM",
+    "checkOut": "11 AM",
+    "parking": "1",
+    "quietHours": "10 PM",
+    "contactEmail": "host@example.com",
+    "tags": [
+      "2 bedrooms",
+      "Private entrance",
+      "Quiet area",
+      "Free parking"
+    ],
+    "faq": [
+      {
+        "category": "arrival",
+        "question": "How do I self check in?",
+        "answer": "The keypad code and entrance photos will be sent on the day of arrival. Please use the designated entrance.",
+        "keywords": "self check-in keypad entrance"
+      },
+      {
+        "category": "arrival",
+        "question": "Is parking available?",
+        "answer": "One free parking space is included. Extra vehicles should use legal street parking.",
+        "keywords": "parking street parking vehicle"
+      },
+      {
+        "category": "home",
+        "question": "Is laundry available?",
+        "answer": "Laundry is not available for this suite. Long-stay guests may contact the host in advance.",
+        "keywords": "laundry washer dryer"
+      },
+      {
+        "category": "home",
+        "question": "Are linens and towels provided?",
+        "answer": "Clean linens, bath towels, and basic toiletries are provided.",
+        "keywords": "linens towels toiletries"
+      },
+      {
+        "category": "rules",
+        "question": "Are pets allowed?",
+        "answer": "Pets are not allowed by default. Please contact the host in advance for special requests.",
+        "keywords": "pets dog cat"
+      },
+      {
+        "category": "arrival",
+        "question": "Can I check out late?",
+        "answer": "Standard check-out is 11 AM. Late check-out depends on the cleaning schedule and must be approved in advance.",
+        "keywords": "late checkout leave"
+      },
+      {
+        "category": "local",
+        "question": "Are shops nearby?",
+        "answer": "Grocery stores, convenience stores, and coffee shops are a short drive away.",
+        "keywords": "grocery shops coffee"
+      }
+    ]
+  }
+}

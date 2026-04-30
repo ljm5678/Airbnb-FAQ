@@ -1,0 +1,160 @@
+{
+  "id": "peregrine",
+  "gallery": [
+    "asset/exterior.jpg",
+    "asset/living-room.jpg",
+    "asset/bedroom.jpg"
+  ],
+  "zh": {
+    "chip": "海景",
+    "name": "Peregrine 海景三房",
+    "shortName": "海景三房",
+    "address": "6523 Peregrine Road, Nanaimo, BC",
+    "shortDescription": "适合家庭入住，180° 海景，空间宽敞。",
+    "description": "三室海景套房，适合家庭和朋友入住，提供宽敞客厅、海景视野、免费停车和自助入住。",
+    "heroTitle": "欢迎入住 Peregrine 海景三房。",
+    "heroText": "这里适合家庭或朋友出行，提供宽敞客厅、海景视野、免费停车和自助入住。",
+    "checkIn": "下午 4 点",
+    "checkOut": "上午 11 点",
+    "parking": "2 个",
+    "quietHours": "晚上 10 点",
+    "contactEmail": "lydia17883@gmail.com",
+    "tags": [
+      "自助入住",
+      "免费停车",
+      "海景",
+      "适合家庭"
+    ],
+    "faq": [
+      {
+        "category": "arrival",
+        "question": "几点可以入住？如何进入？",
+        "answer": "标准入住时间为下午 4:00 之后。请按照入住前发送的信息，从侧边入口进入，并使用门锁密码开门。",
+        "keywords": "入住 到达 门锁 密码 入口"
+      },
+      {
+        "category": "arrival",
+        "question": "车可以停在哪里？",
+        "answer": "车道上提供两个免费停车位。请不要挡住车库门或邻居车道。",
+        "keywords": "停车 车位 车道 街边"
+      },
+      {
+        "category": "home",
+        "question": "Wi-Fi 信息是什么？",
+        "answer": "网络名称和密码会在入住前发送给客人。这里是临时内容，发布前请替换成真实 Wi-Fi 信息。",
+        "keywords": "无线网络 网络 密码 internet"
+      },
+      {
+        "category": "home",
+        "question": "厨房提供什么？",
+        "answer": "厨房提供基本锅具、餐具、杯子、热水壶、微波炉、咖啡机和冰箱。",
+        "keywords": "厨房 做饭 餐具 冰箱 微波炉"
+      },
+      {
+        "category": "rules",
+        "question": "主要房屋规则是什么？",
+        "answer": [
+          "禁止吸烟或电子烟。",
+          "禁止派对或活动。",
+          "禁止使用蜡烛或明火。",
+          "未经允许不可携带宠物。",
+          "安静时段为晚上 10 点至早上 8 点。"
+        ],
+        "keywords": "规则 吸烟 宠物 聚会 安静"
+      },
+      {
+        "category": "arrival",
+        "question": "退房前需要做什么？",
+        "answer": [
+          "请关闭灯、炉灶和小家电。",
+          "请锁好门窗。",
+          "请简单整理垃圾。",
+          "离开后请发消息告知房东。"
+        ],
+        "keywords": "退房 离开 清洁 垃圾"
+      },
+      {
+        "category": "local",
+        "question": "附近有什么？",
+        "answer": "附近有海边步道、公园、超市、咖啡店和餐厅。",
+        "keywords": "周边 海边 公园 超市 餐厅"
+      }
+    ]
+  },
+  "en": {
+    "chip": "Ocean View",
+    "name": "Peregrine Ocean View 3BR",
+    "shortName": "Ocean View 3BR",
+    "address": "6523 Peregrine Road, Nanaimo, BC",
+    "shortDescription": "Family-friendly, spacious, with 180° ocean views.",
+    "description": "A three-bedroom ocean-view suite, ideal for families and groups, with a spacious living room, free parking, and self check-in.",
+    "heroTitle": "Welcome to Peregrine Ocean View 3BR.",
+    "heroText": "A spacious home for families or groups, with ocean views, free parking, and self check-in.",
+    "checkIn": "4 PM",
+    "checkOut": "11 AM",
+    "parking": "2",
+    "quietHours": "10 PM",
+    "contactEmail": "host@example.com",
+    "tags": [
+      "Self check-in",
+      "Free parking",
+      "Ocean view",
+      "Family friendly"
+    ],
+    "faq": [
+      {
+        "category": "arrival",
+        "question": "What time is check-in and how do I enter?",
+        "answer": "Standard check-in is after 4:00 PM. Please use the side entrance and keypad code sent before arrival.",
+        "keywords": "check-in arrival door code entrance"
+      },
+      {
+        "category": "arrival",
+        "question": "Where can I park?",
+        "answer": "Two driveway parking spaces are included. Please do not block the garage or neighbors' driveway.",
+        "keywords": "parking driveway vehicle car"
+      },
+      {
+        "category": "home",
+        "question": "What is the Wi-Fi information?",
+        "answer": "The Wi-Fi network and password will be sent before arrival. This is temporary content and should be replaced before publishing.",
+        "keywords": "wifi internet password network"
+      },
+      {
+        "category": "home",
+        "question": "What kitchen items are provided?",
+        "answer": "The kitchen includes basic cookware, dishes, cups, kettle, microwave, coffee maker, and refrigerator.",
+        "keywords": "kitchen cooking dishes fridge microwave"
+      },
+      {
+        "category": "rules",
+        "question": "What are the main house rules?",
+        "answer": [
+          "No smoking or vaping.",
+          "No parties or events.",
+          "No candles or open flames.",
+          "No pets unless approved.",
+          "Quiet hours are from 10 PM to 8 AM."
+        ],
+        "keywords": "rules smoking pets parties quiet"
+      },
+      {
+        "category": "arrival",
+        "question": "What should I do before check-out?",
+        "answer": [
+          "Turn off lights, stove, and small appliances.",
+          "Lock all doors and windows.",
+          "Tidy the garbage area.",
+          "Message the host after leaving."
+        ],
+        "keywords": "checkout leave clean garbage"
+      },
+      {
+        "category": "local",
+        "question": "What is nearby?",
+        "answer": "Nearby places include seaside walking trails, parks, grocery stores, coffee shops, and restaurants.",
+        "keywords": "local beach park grocery restaurant"
+      }
+    ]
+  }
+}

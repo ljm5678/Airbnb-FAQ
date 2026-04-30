@@ -1,0 +1,138 @@
+{
+  "id": "garden-suite",
+  "gallery": [
+    "asset/exterior.jpg",
+    "asset/living-room.jpg",
+    "asset/bedroom.jpg"
+  ],
+  "zh": {
+    "chip": "花园",
+    "name": "Garden Suite 花园套房",
+    "shortName": "花园套房",
+    "address": "示例地址，Nanaimo, BC",
+    "shortDescription": "独立入口，适合情侣、单人旅行或商务住宿。",
+    "description": "安静、私密、温馨，适合情侣、单人旅行者或临时商务住宿。",
+    "heroTitle": "欢迎入住 Garden Suite 花园套房。",
+    "heroText": "安静、私密、温馨，适合情侣、单人旅行者或临时商务住宿。",
+    "checkIn": "下午 3 点",
+    "checkOut": "上午 10 点",
+    "parking": "1 个",
+    "quietHours": "晚上 9 点",
+    "contactEmail": "host@example.com",
+    "tags": [
+      "独立入口",
+      "花园景观",
+      "适合情侣",
+      "安静"
+    ],
+    "faq": [
+      {
+        "category": "arrival",
+        "question": "入口在哪里？",
+        "answer": "请沿车道旁边的小路进入后院，花园套房入口在右侧。",
+        "keywords": "入口 后院 小路 门"
+      },
+      {
+        "category": "arrival",
+        "question": "几点可以入住？",
+        "answer": "标准入住时间为下午 3 点之后。如需提前放行李，请提前联系。",
+        "keywords": "入住 时间 行李"
+      },
+      {
+        "category": "home",
+        "question": "是否有厨房？",
+        "answer": "提供简易小厨房，包括微波炉、水壶、小冰箱和基础餐具。",
+        "keywords": "厨房 小厨房 微波炉 冰箱"
+      },
+      {
+        "category": "home",
+        "question": "是否有空调或暖气？",
+        "answer": "提供基础供暖。夏季如需风扇或额外设备，请联系房东。",
+        "keywords": "空调 暖气 风扇"
+      },
+      {
+        "category": "rules",
+        "question": "是否允许访客？",
+        "answer": "未登记访客不可过夜。如有访客，请提前告知房东。",
+        "keywords": "访客 过夜 登记"
+      },
+      {
+        "category": "arrival",
+        "question": "退房需要注意什么？",
+        "answer": "请带走个人物品、关灯、锁门，并将垃圾放到指定位置。",
+        "keywords": "退房 垃圾 关灯 锁门"
+      },
+      {
+        "category": "local",
+        "question": "附近适合散步吗？",
+        "answer": "附近有安静社区道路和公园，适合短距离散步。",
+        "keywords": "散步 公园 社区"
+      }
+    ]
+  },
+  "en": {
+    "chip": "Garden",
+    "name": "Garden Suite",
+    "shortName": "Garden Suite",
+    "address": "Sample Address, Nanaimo, BC",
+    "shortDescription": "Private entrance, ideal for couples, solo travelers, or business stays.",
+    "description": "A quiet, private, and cozy suite for couples, solo travelers, or temporary business stays.",
+    "heroTitle": "Welcome to the Garden Suite.",
+    "heroText": "A quiet, private, and cozy suite for couples, solo travelers, or temporary business stays.",
+    "checkIn": "3 PM",
+    "checkOut": "10 AM",
+    "parking": "1",
+    "quietHours": "9 PM",
+    "contactEmail": "lydia17883@gmail.com",
+    "tags": [
+      "Private entrance",
+      "Garden view",
+      "Couple friendly",
+      "Quiet"
+    ],
+    "faq": [
+      {
+        "category": "arrival",
+        "question": "Where is the entrance?",
+        "answer": "Walk along the side path beside the driveway into the backyard. The suite entrance is on the right.",
+        "keywords": "entrance backyard path door"
+      },
+      {
+        "category": "arrival",
+        "question": "What time is check-in?",
+        "answer": "Standard check-in is after 3 PM. Please contact the host in advance if you need to drop off luggage early.",
+        "keywords": "check-in luggage arrival"
+      },
+      {
+        "category": "home",
+        "question": "Is there a kitchen?",
+        "answer": "A kitchenette is provided, including a microwave, kettle, mini fridge, and basic dishes.",
+        "keywords": "kitchen kitchenette microwave fridge"
+      },
+      {
+        "category": "home",
+        "question": "Is heating or air conditioning available?",
+        "answer": "Basic heating is provided. For a fan or extra equipment in summer, please contact the host.",
+        "keywords": "heating air conditioning fan"
+      },
+      {
+        "category": "rules",
+        "question": "Are visitors allowed?",
+        "answer": "Unregistered visitors may not stay overnight. Please inform the host in advance if you expect visitors.",
+        "keywords": "visitors guests overnight"
+      },
+      {
+        "category": "arrival",
+        "question": "What should I do before check-out?",
+        "answer": "Please take your belongings, turn off lights, lock the door, and place garbage in the designated area.",
+        "keywords": "checkout garbage lights door"
+      },
+      {
+        "category": "local",
+        "question": "Is the area good for walking?",
+        "answer": "The neighborhood has quiet streets and nearby parks suitable for short walks.",
+        "keywords": "walking park neighborhood"
+      }
+    ]
+  }
+}
